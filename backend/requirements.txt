@@ -1,0 +1,46 @@
+# LinguaBridge Backend — Production Dependencies
+# ================================================
+
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+alembic
+aiosqlite
+
+# Validation & Settings
+pydantic
+pydantic-settings
+
+# Image Processing
+Pillow
+opencv-python
+
+# OCR
+pytesseract
+easyocr
+
+# PDF
+PyMuPDF
+
+# ML / Translation
+transformers
+sentencepiece
+sacremoses
+torch
+torchvision
+
+# Async I/O
+aiofiles
+
+# Logging
+loguru
+
+# Environment
+python-dotenv
+
+# HTTP (internal use)
+httpx

@@ -1,0 +1,43 @@
+﻿Analyzing offlinetranslator...                                  
+
+   info - Don't invoke 'print' in production code - check_langs.dart:4:3 - avoid_print
+   info - Don't invoke 'print' in production code - check_langs.dart:6:5 - avoid_print
+   info - 'dart:html' is deprecated and shouldn't be used. Use package:web and dart:js_interop instead - lib\core\utils\web_utils_web.dart:1:1 - deprecated_member_use
+   info - Don't use web-only libraries outside Flutter web plugins - lib\core\utils\web_utils_web.dart:1:1 - avoid_web_libraries_in_flutter
+  error - The method 'debugPrint' isn't defined for the type 'TranslationRepository' - lib\data\repositories\translation_repository.dart:83:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'TranslationRepository' - lib\data\repositories\translation_repository.dart:100:5 - undefined_method
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\settings\settings_screen.dart:259:7 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\settings\settings_screen.dart:260:7 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\splash\splash_screen.dart:37:9 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\splash\splash_screen.dart:40:9 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\splash\splash_screen.dart:45:7 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - test\diag_test.dart:6:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\diag_test.dart:8:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\diag_test.dart:10:5 - avoid_print
+   info - The imported package 'offlinetranslator' isn't a dependency of the importing package - test\widget_test.dart:3:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:offlinetranslator/app.dart' - test\widget_test.dart:3:8 - uri_does_not_exist
+  error - Invalid constant value - test\widget_test.dart:9:16 - invalid_constant
+  error - The function 'LinguaBridgeApp' isn't defined - test\widget_test.dart:9:16 - undefined_function
+   info - Don't invoke 'print' in production code - tmp_check_langs.dart:4:3 - avoid_print
+
+flutter : 19 issues 
+found. (ran in 243.2s)
+At line:1 char:1
++ flutter analyze 
+2>&1 > d:\MiniProject\
+offlinetranslator\anal
+yze_error ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (19 issues    
+ found. (ran in 24    
+3.2s):String) [],     
+RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 

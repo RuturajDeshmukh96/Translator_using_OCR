@@ -1,0 +1,102 @@
+# ==========================================
+# 1. Miscellaneous & OS Large Files
+# ==========================================
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.zip
+*.tar.gz
+*.rar
+
+# ==========================================
+# 2. IDE (IntelliJ / VS Code / Android Studio)
+# ==========================================
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# ==========================================
+# 3. Flutter & Dart (Deep Cleanup)
+# ==========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# वेगवेगळ्या जागी बनणारे बिल्ड फोल्डर्स (हेच ११ GB खातात)
+build/
+build_out/
+build_output/
+analyze_out/
+analyze_output/
+out/
+flutter/
+c_flutter/
+*.apk
+*.aab
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Platform Specific Build Artefacts
+android/app/build/
+ios/Flutter/Ephemeral/
+linux/flutter/ephemeral/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# ==========================================
+# 4. Backend (Python / Node / DB Large Files)
+# ==========================================
+# जर बॅकएंडमध्ये व्हर्च्युअल एन्व्हायरनमेंट असेल
+backend/.venv/
+backend/env/
+backend/venv/
+backend/__pycache__/
+# AI/ML Models cache (हा ११ GB चा विलन आहे)
+backend/models_cache/
+
+# डेटाबेस आणि स्क्रीनशॉटच्या मोठ्या फाईल्स
+backend/*.db
+backend/*.sqlite3
+*.png
+*.jpg
+*.jpeg
+
+# स्पेसिफिक फाईल
+CLAUDE_AGENT_PROMPT_FULL*
+large_files*
+tmp_status*
+
+# Ensure ignoring all of these huge extensions globally
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.incomplete
+*.so
+*.dll
+*.lib
+*.dill
+*.jar
+*.pack
+*.idx
